@@ -1,13 +1,13 @@
 name: Helm Lint
 on:
   pull_request:
-    paths: 
-        - 'charts/**'
+    paths:
+      - 'charts/**'
 
-jobs: 
+jobs:
   helm-lint:
     name: helm lint
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: lint helm

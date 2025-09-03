@@ -3,7 +3,7 @@ on: [pull_request]
 
 jobs:
   make-install:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -25,6 +25,6 @@ jobs:
           ## Check disk to avoid failed shard assignments due to watermarking
           df -h
           cd opensearch-operator
-          
+
           make build manifests
           make install

@@ -1,16 +1,11 @@
 name: Release Helm Charts
 
-on:
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
+on: push
 jobs:
   release:
     permissions:
       contents: write
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v3
